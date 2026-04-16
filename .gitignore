@@ -13,6 +13,7 @@ target/
 .classpath
 .settings/
 .bsp/
+/funcional/cs
 
 # Archivos del sistema
 .DS_Store

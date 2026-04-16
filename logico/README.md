@@ -106,6 +106,9 @@ swipl
 ?- jugadores(A,B,C,D).
 ```
 
+4) Trace: `trace.`
+   Stop trace: `nodebug.`
+
 ## Common troubleshooting
 
 - **"Unknown procedure"**: the file was not loaded, or the predicate name/arity is wrong.

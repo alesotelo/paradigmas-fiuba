@@ -18,7 +18,7 @@ vehiculoConMotor(X) :- vehiculo(X), tieneMotor(X).
 % 2- (★) Clasificar los siguientes términos en variables, números, átomos o términos compuestos. Explicar brevemente cada uno.
 /*
 
-    X.: Variable que todafia no fue ligada, despues de ligarse no puede ser modificada
+    X.: Variable que todavia no fue ligada, despues de ligarse no puede ser modificada
     juan.: Atomo, constante
     Persona. Variable
     persona(juan). Termino Compuesto. Hecho que dice que afirma que juan es persona.
